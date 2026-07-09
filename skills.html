@@ -1,0 +1,370 @@
+ <!doctype html>
+<html>
+<head>
+<title>test</title>	
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SKILLS</title>
+<style>
+  body
+  {
+  position: fixed;
+  background:hsla(0,0%,0%,1.0)
+  }
+  .ul
+  {
+  display: inline-flex;
+  position: relative;
+  left:560px;
+  top:-425px;  
+  }
+  .li
+  {
+  opacity: 0;    
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 0.2s;
+  animation-fill-mode: forwards;  
+  text-decoration: none;  
+  padding: 5px;
+  border-radius: 20px;
+  transition: 0.6s ease;  
+    color: white;
+  font-size: 18px;
+  margin-left: 60px;  
+  }
+  .a
+  {
+  font-size: 18px;  
+  color: white;  
+  text-decoration: none;  
+  }
+  .li:hover
+  {
+  color: red;  
+  cursor: pointer;
+  text-shadow: 1px 1px 100px red ;  
+  transform: translate(0,-5px) scale(1.1);
+  }
+  .img
+  {
+  opacity: 0;    
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 0.2s;
+  animation-fill-mode: forwards;    
+  width: 380px;
+  height: 470px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  left:-660px;
+  top:60px;  
+  }
+  h1
+  {
+  position: relative;
+  top:-1s0px;  
+  color: red;
+  margin-left: 20px;  
+  }
+  
+  .hi
+  {
+  opacity: 0;    
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 0.5s;
+  animation-fill-mode: forwards;  
+  color:red;
+  position: relative;
+  top: -430px;
+  left:640px;  
+  }
+  span
+  {
+  color:azure;
+  }
+  .iam
+  {
+  margin-left: 20px;  
+  }
+  p
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1s;
+  animation-fill-mode: forwards;    
+  font-size: 15px;  
+  color:azure;
+  position: relative;
+  top: -436px;
+  left: 640px;
+  margin-left: 20px;s  
+  }
+  @keyframes noon
+  {
+    to{opacity: 1;}  
+  }
+  .fac
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1.4s;
+  animation-fill-mode: forwards;  
+  width: 45px;
+  height: 45px;
+  position: relative;
+  top:-430px;
+  left: 640px;
+  margin-left: 20px;
+  transition: 0.2s ease;  
+  }
+  .fac:hover
+  {
+  cursor: pointer;
+  transform: scale(1.05);
+  }
+  h1{opacity: 0;    
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 0.2s;
+  animation-fill-mode: forwards;}
+  .skills
+  {
+  font-size: 40px;  
+  text-shadow: 0 0 50px red;  
+  position: relative;
+  top:-400px;
+  left: 770px;  
+  }
+  p
+  {
+  font-size: 17px;  
+  width:350px;
+  position: relative;
+  top:-340px;
+  left: 420px;  
+  }
+  .years
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1.5s;
+  animation-fill-mode: forwards;  
+  color: red;  
+  position: relative;
+  top:-350px;
+  left: 420px;    
+  font-size: 80px;  
+  }
+  .experince
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1.5s;
+  animation-fill-mode: forwards;  
+  font-size: 20px;  
+  position: relative;
+  top:-390px;
+  left: 420px;      
+  }
+  .experince2
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1.5s;
+  animation-fill-mode: forwards;  
+  font-size: 20px;  
+  position: relative;
+  top:-390px;
+  left: 470px;      
+  }
+  .html
+  {
+  color: red;  
+  font-size: 86px;  
+  position: relative;
+  top:-680px;
+  left:920px;
+  
+  }
+  .html2
+  {
+  color:red;
+  font-size: 25px;
+  position: relative;
+  top:-80px;
+  left: -170px;  
+  }
+  button
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 2s;
+  animation-fill-mode: forwards;  
+  width: 45px;  
+  border-color: red;  
+  transition: 0.4s;  
+  margin-left: 30px;  
+  position: relative;
+  left: 390px;
+  top:-810px;  
+  width: 160px;  
+  padding: 10px;
+  background: black;
+  color: red;
+  border-radius: 25px;  
+  }
+  button:hover
+  {
+  border: none;
+  box-shadow: 0 0 20xp red;  
+  cursor: pointer;
+  background: red;
+  color: black;
+  transform: scale(1.1);
+  }
+  @media (max-width: 900px) {
+    html, body {
+      overflow-x: hidden;
+    }
+
+    body {
+      position: relative;
+      min-height: 100vh;
+      padding-bottom: 40px;
+      text-align: center;
+    }
+
+    .ul {
+      left: 0;
+      top: 0;
+      flex-wrap: wrap;
+      justify-content: center;
+      width: 100%;
+      margin: 15px 0 0 0;
+    }
+
+    .li {
+      margin-left: 15px;
+      font-size: 15px;
+    }
+
+    .img {
+      left: 0;
+      top: 20px;
+      display: block;
+      margin: 20px auto 0 auto;
+      width: 220px;
+      height: 270px;
+    }
+
+    .skills {
+      left: 0;
+      top: 20px;
+      display: block;
+      font-size: 28px;
+      margin: 20px 0 0 0;
+    }
+
+    p {
+      left: 0;
+      top: 20px;
+      width: 90%;
+      max-width: 400px;
+      margin: 20px auto;
+      font-size: 15px;
+    }
+
+    .years {
+      left: 0;
+      top: 0;
+      display: block;
+      font-size: 55px;
+      margin-top: 10px;
+    }
+
+    .experince, .experince2 {
+      left: 0;
+      top: 0;
+      display: block;
+      font-size: 16px;
+      margin: 0;
+    }
+
+    .html {
+      left: 0;
+      top: 0;
+      font-size: 50px;
+      margin: 15px 0;
+      width: auto;
+    }
+
+    .html2 {
+      left: 0;
+      top: 0;
+      font-size: 18px;
+    }
+
+    button {
+      left: 0;
+      top: 0;
+      display: inline-block;
+      margin: 15px 10px 0 10px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .li {
+      font-size: 13px;
+      margin-left: 8px;
+    }
+    .img {
+      width: 160px;
+      height: 200px;
+    }
+    .skills {
+      font-size: 24px;
+    }
+    p {
+      font-size: 14px;
+    }
+    .years {
+      font-size: 42px;
+    }
+    .html {
+      font-size: 38px;
+    }
+    button {
+      width: 130px;
+      font-size: 14px;
+    }
+  }
+</style>  
+</head>
+<body>  
+<ul type="none" class="ul">    
+<a class="a" href="Home.html"><li class="li">Home</li></a>  
+<a href="servi.html" class="a"><li class="li">Services</li></a>  
+<a class="a" href="skills.html"><li class="li">Skills</li></a><a class="a" href="Educa.html"><li class="li">Education</li></a>  
+<a href="conect with me.html" class="a"><li class="li">Contact</li></a>  
+</ul>
+<img class="img" src="img/photo_2026-07-08_14-47-35.jpg" >    
+<h1 class="skills">Skills</h1>
+<p>I am a beginner Front-End Developer passionate about building modern and responsive websites. I enjoy learning new technologies, improving my coding skills, and creating clean, user-friendly web interfaces. Every project helps me grow and become a better developer.</p>
+<span class="years">1</span>
+<span class="experince">year of<br></span>
+<span class="experince2">experience</span>
+<p class="html">90%<span class="html2"> html</span></p>  
+<p class="html">70%<span class="html2"> CSS</span></p>
+<a href="https://ayhem-finel.vercel.app/h1.html"><button>Project 1</button></a>
+<a href="https://elina-eight.vercel.app/elina1.html"><button>Project 2</button></a>  
+</body>
+</html>	

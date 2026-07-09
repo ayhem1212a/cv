@@ -1,0 +1,255 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>servise</title>
+<style>
+  body
+  {
+  position: fixed;  
+  background:hsla(0,0%,0%,1.0)
+  }
+  .ul
+  {
+  display: inline-flex;
+  position: relative;
+  left:560px;
+  top:0px;  
+  }
+  .li
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 0.2s;
+  animation-fill-mode: forwards;  
+  text-decoration: none;  
+  padding: 5px;
+  border-radius: 20px;
+  transition: 0.6s ease;  
+    color: white;
+  font-size: 18px;
+  margin-left: 60px;  
+  }
+  .a
+  {
+  font-size: 18px;  
+  color: white;  
+  text-decoration: none;  
+  }
+  @keyframes noon
+  {
+    to{opacity: 1;}  
+  }
+  .li:hover
+  {
+  color: red;  
+  cursor: pointer;
+  text-shadow: 1px 1px 100px red ;  
+  transform: translate(0,-5px) scale(1.1);
+  }
+  .h1
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 0.5s;
+  animation-fill-mode: forwards;  
+  text-shadow: 0 0 20px red;  
+  color: red;
+  font-size: 35px;
+  position: relative;
+  left:580px;  
+  top:0px;  
+  }
+  .big
+  {
+  display: flex;  
+  }
+  .sard
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1s;
+  animation-fill-mode: forwards;  
+  transition: 0.6s;  
+  z-index: 2;  
+  margin-top: 30px;  
+  margin-left: 50px;  
+  text-align: center;
+  position: relative;
+  border-radius: 30px;  
+  top:-15px;  
+  left:80px;  
+  width: 300px;
+  height: 187px;
+   background: rgba(255, 255, 255, 0.08);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(2px);
+
+    border: 1px solid rgba(255, 215, 0, 0.18);
+    border-radius: 25px;
+
+    box-shadow:
+        0 10px 35px rgba(0,0,0,.45),
+        inset 0 1px 1px rgba(255,255,255,.18),
+        0 0 20px rgba(255,215,0,.08);
+  }
+  p
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1.4s;
+  animation-fill-mode: forwards;  
+  font-size: 27px;  
+  color: red;
+  margin-top: 10px;
+  position: relative;  
+  top:10px;  
+  margin: 10px;  
+  }
+  @keyframes noon2
+  {
+    to{
+    transform: translate(340px);
+    opacity: 1;
+    }  
+  }
+  span
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1.8s;
+  animation-fill-mode: forwards;  
+  font-size: 20px;  
+  color:aliceblue;
+  top:10px;
+  position: relative;  
+  }
+  .sard:hover
+  {
+  transform: scale(1.1);
+  cursor: crosshair;
+  background: red;
+  }
+  .sard:hover p
+  {
+  color:whitesmoke;
+  }
+  .sard:hover span
+  {
+  color:black;
+  }
+  .moon
+  {
+  opacity: 0;  
+  animation-name: noon2;
+  animation-duration: 1s;
+  animation-delay: 0.5s;
+  animation-fill-mode: forwards;  
+  z-index: 1;  
+  position: absolute;
+  top: -23px;
+  left: -680px;
+  width:640px;
+  }
+  @keyframes noon
+  {
+    to{opacity: 1;}  
+  }
+  @media (max-width: 900px) {
+    body {
+      position: static;
+      overflow-x: hidden;
+      min-height: 100vh;
+      padding-bottom: 40px;
+    }
+
+    .ul {
+      left: 0;
+      top: 0;
+      flex-wrap: wrap;
+      justify-content: center;
+      width: 100%;
+      margin: 15px 0 0 0;
+    }
+
+    .li {
+      margin-left: 15px;
+      font-size: 15px;
+    }
+
+    .h1 {
+      left: 0;
+      top: 0;
+      display: block;
+      text-align: center;
+      font-size: 26px;
+      margin: 25px 0 0 0;
+    }
+
+    .big {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .sard {
+      left: 0;
+      top: 0;
+      margin: 15px auto;
+      width: 85%;
+      max-width: 320px;
+      height: auto;
+      padding-bottom: 15px;
+    }
+
+    .moon {
+      display: none;
+    }
+  }
+	@media (max-width: 480px) {
+    p {
+      font-size: 20px;
+    }
+    span {
+      font-size: 16px;
+    }
+    .li {
+      font-size: 13px;
+      margin-left: 8px;
+    }
+  }
+</style>  
+</head>
+<body>
+<ul type="none" class="ul">    
+<a class="a" href="Home.html"><li class="li">Home</li></a>  
+<a href="servi.html" class="a"><li class="li">Services</li></a>  
+<a class="a" href="skills.html"><li class="li">Skills</li></a>
+<a class="a" href="Educa.html"><li class="li">Education</li></a>  
+<a href="conect with me.html" class="a"><li class="li">Contact</li></a>  
+</ul>
+<h1 class="h1">Sevices</h1>  
+<div class="big">
+  <div class="sard"><p>Web Design<br><span>
+Creating clean, modern, and visually appealing websites that provide a great user experience.</span></p></div>
+  <div class="sard"><p>Responsive Design<br><span>
+Building websites that adapt perfectly to desktops, tablets, and mobile devices.</span></p></div>
+  <div class="sard"><p>Landing Pages<br><span>
+Designing fast, attractive, and high-converting landing pages for businesses and personal projects.</span></p></div>  
+</div>
+<div class="big">
+  <div class="sard"><p>Website Maintenance<br><span>
+Updating website content, fixing layout issues, and improving overall performance.</span></p></div>
+  <div class="sard"><p>UI Development<br><span>
+Developing user-friendly interfaces with a focus on simplicity, usability, and clean design.</span></p></div>
+  <div class="sard"><p>Portfolio Websites<br><span>
+Creating professional portfolio websites to showcase skills, projects, and personal achievements.</span></p></div>  
+</div>
+<img src="img/photo_2026-07-08_21-46-43.jpg" class="moon">  
+</body>
+</html>

@@ -1,0 +1,379 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Education</title>
+<style>
+  body
+  {
+  position: fixed;
+  background:hsla(0,0%,0%,1.0)
+  }
+  .ul
+  {
+  z-index: 2;  
+  display: inline-flex;
+  position: relative;
+  left:560px;
+  top:-425px;  
+  }
+  .li
+  {
+  opacity: 0;    
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 0.2s;
+  animation-fill-mode: forwards;  
+  text-decoration: none;  
+  padding: 5px;
+  border-radius: 20px;
+  transition: 0.6s ease;  
+    color: white;
+  font-size: 18px;
+  margin-left: 60px;  
+  }
+  .a
+  {
+  font-size: 18px;  
+  color: white;  
+  text-decoration: none;  
+  }
+  .li:hover
+  {
+  color: red;  
+  cursor: pointer;
+  text-shadow: 1px 1px 100px red ;  
+  transform: translate(0,-5px) scale(1.1);
+  }
+  .img
+  {
+  opacity: 0;    
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 0.2s;
+  animation-fill-mode: forwards;    
+  width: 380px;
+  height: 470px;
+  border-radius: 50%;
+  object-fit: cover;
+  position: relative;
+  left:-660px;
+  top:60px;  
+  }
+  h1
+  {
+  position: relative;
+  top:-1s0px;  
+  color: red;
+  margin-left: 20px;  
+  }
+  
+  .hi
+  {
+  opacity: 0;    
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 0.5s;
+  animation-fill-mode: forwards;  
+  color:red;
+  position: relative;
+  top: -430px;
+  left:640px;  
+  }
+  span
+  {
+  color:azure;
+  }
+  .iam
+  {
+  margin-left: 20px;  
+  }
+  p
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1s;
+  animation-fill-mode: forwards;    
+  font-size: 15px;  
+  color:azure;
+  position: relative;
+  top: -436px;
+  left: 640px;
+  margin-left: 20px;s  
+  }
+  @keyframes noon
+  {
+    to{opacity: 1;}  
+  }
+  .fac
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1.4s;
+  animation-fill-mode: forwards;  
+  width: 45px;
+  height: 45px;
+  position: relative;
+  top:-430px;
+  left: 640px;
+  margin-left: 20px;
+  transition: 0.2s ease;  
+  }
+  .fac:hover
+  {
+  cursor: pointer;
+  transform: scale(1.05);
+  }
+  h1{opacity: 0;    
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 0.2s;
+  animation-fill-mode: forwards;}
+  .skills
+  {
+  z-index: 2;s  
+  font-size: 40px;  
+  text-shadow: 0 0 50px red;  
+  position: relative;
+  top:-430px;
+  left: 720px;  
+  }
+  p
+  {
+  font-size: 17px;  
+  width:350px;
+  position: relative;
+  top:-340px;
+  left: 420px;  
+  }
+  .p
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1s;
+  animation-fill-mode: forwards;    
+  z-index: 2;  
+  text-shadow: 0 0 25px red;  
+  font-size: 24px;  
+  color: red;
+  position: relative;
+  top:-410px;
+  left: 470px;  
+  }
+  .pd
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1.5s;
+  animation-fill-mode: forwards;  
+  z-index: 2;  
+  text-align: center;  
+  width:280px;
+  position: relative;
+  top:-410px;
+  left: 410px;  
+  }
+  .m
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1s;
+  animation-fill-mode: forwards;  
+  z-index: 2;  
+  text-shadow: 0 0 25px red;  
+  font-size: 24px;  
+  color: red;
+  position: relative;
+  top:-590px;
+  left: 980px;    
+  }
+  .md
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1.5s;
+  animation-fill-mode: forwards;  
+  z-index: 2;  
+  text-align: center;  
+  width:280px;
+  position: relative;
+  top:-590px;
+  left: 910px;  
+  }
+  .h
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1s;
+  animation-fill-mode: forwards;  
+  z-index: 2;  
+  text-shadow: 0 0 25px red;  
+  font-size: 24px;  
+  color: red;
+  position: relative;
+  top:-590px;
+  left: 730px;      
+  }
+  .hd
+  {
+  opacity: 0;  
+  animation-name: noon;
+  animation-duration: 1s;
+  animation-delay: 1.5s;
+  animation-fill-mode: forwards;    
+  z-index: 2;  
+  text-align: center;  
+  width:280px;
+  position: relative;
+  top:-590px;
+  left: 660px;  
+  }
+  .moon
+  {
+  opacity: 0;  
+  animation-name: noon2;
+  animation-duration: 1s;
+  animation-delay: 0.4s;
+  animation-fill-mode: forwards;    
+  width: 500px;z-index: 1;
+  position: relative;
+  top: -1400px;
+  left: 1400px;  
+  }
+  @keyframes noon2
+  {
+    to
+    {
+    opacity: 1;
+    transform: translate(-400px);
+    }  
+  }
+  @media (max-width: 900px) {
+    html, body {
+      overflow-x: hidden;
+    }
+
+    body {
+      position: relative;
+      min-height: 100vh;
+      padding-bottom: 40px;
+      text-align: center;
+    }
+
+    .ul {
+      left: 0;
+      top: 0;
+      flex-wrap: wrap;
+      justify-content: center;
+      width: 100%;
+      margin: 15px 0 0 0;
+    }
+
+    .li {
+      margin-left: 15px;
+      font-size: 15px;
+    }
+
+    .img {
+      left: 0;
+      top: 20px;
+      display: block;
+      margin: 20px auto 0 auto;
+      width: 200px;
+      height: 250px;
+    }
+
+    .skills {
+      left: 0;
+      top: 20px;
+      display: block;
+      font-size: 28px;
+      margin: 20px 0 0 0;
+    }
+
+    .p, .m, .h {
+      left: 0;
+      top: 20px;
+      display: block;
+      font-size: 20px;
+      margin: 25px 0 8px 0;
+    }
+
+    .pd, .md, .hd {
+      left: 0;
+      top: 20px;
+      display: block;
+      width: 90%;
+      max-width: 400px;
+      margin: 0 auto 10px auto;
+    }
+
+    .moon {
+      animation: none;
+      opacity: 1;
+      position: absolute;
+      top: 10px;
+      left: auto;
+      right: -80px;
+      width: 200px;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .li {
+      font-size: 13px;
+      margin-left: 8px;
+    }
+    .img {
+      width: 150px;
+      height: 190px;
+    }
+    .skills {
+      font-size: 24px;
+    }
+    .p, .m, .h {
+      font-size: 17px;
+    }
+    .pd, .md, .hd {
+      font-size: 14px;
+    }
+    .moon {
+      width: 140px;
+      right: -55px;
+    }
+  }
+</style>  
+</head>
+<body>  
+<ul type="none" class="ul">    
+<a class="a" href="Home.html"><li class="li">Home</li></a>  
+<a href="servi.html" class="a"><li class="li">Services</li></a>  
+<a class="a" href="skills.html"><li class="li">Skills</li></a>
+<a class="a" href="Educa.html"><li class="li">Education</li></a>  
+<a href="conect with me.html" class="a"><li class="li">Contact</li></a>  
+</ul>
+<img class="img" src="img/photo_2026-07-08_14-47-35.jpg" >    
+<h1 class="skills">Education</h1>
+<h3 class="p">Primary Education</h3>
+<p class="pd">Consistently ranked among the top students in my class.
+Winner of the Tenth District Champion school competition.
+Graduated 2nd in my class with a 9.20/10 GPA.</p>  
+<h3 class="m">Middle School</h3>  
+<p class="md">Maintained top academic performance throughout middle school.
+Passed the BEM (Brevet d'Enseignement Moyen) with a score of 17.95/20.
+Ranked 2nd in my school and 9th in Berhoum.</p>    
+<h3 class="h">Middle School</h3>  
+<p class="hd">Maintained top academic performance throughout middle school.
+Passed the BEM (Brevet d'Enseignement Moyen) with a score of 17.95/20.
+Ranked 2nd in my school and 9th in Berhoum.</p>      
+<img class="moon" src="img/photo_2026-07-08_21-46-43.jpg">  
+</body>
+</html>	
